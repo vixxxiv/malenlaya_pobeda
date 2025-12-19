@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Ресторан «Маленькая победа» — онлайн‑заказ пасты, супов, салатов, выпечки, напитков и десертов." />
+  <title>Корзина · Маленькая победа</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="На главную">
+        <div class="brand-mark">МП</div>
+        <div class="brand-title">
+          <b>Маленькая победа</b>
+          <span>домашняя кухня · онлайн‑заказ</span>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Основное меню">
+        <a href="index.html">О ресторане</a>
+        <a href="menu.html">Меню</a>
+        <a href="chefs.html">Повара</a>
+        <a href="reviews.html">Отзывы</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="badge" title="Количество товаров в корзине">🧺 <b data-cart-count>0</b></span>
+        <a class="btn secondary" href="cart.html">Корзина</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="section">
+  <div class="container">
+    <h2>Корзина и оформление</h2>
+    <div class="cart-wrap" style="margin-top:12px;">
+      <div>
+        <div id="cartEmpty" class="notice" style="display:none;">
+          Корзина пуста. Перейдите в <a href="menu.html" style="text-decoration:underline;">меню</a> и добавьте блюда.
+        </div>
+        <div id="cartList" class="cart-list" aria-live="polite"></div>
+      </div>
+
+      <aside class="summary">
+        <h3>Итого</h3>
+        <div class="row"><span>Сумма</span><b id="sum">0 ₽</b></div>
+        <div class="row"><span>Приготовление</span><b id="prep">0 мин</b></div>
+        <div class="row">
+          <span>Расстояние (км)</span>
+          <span style="width:120px;">
+            <input class="input" id="km" type="number" min="0" step="1" value="5" />
+          </span>
+        </div>
+        <div class="row"><span>Доставка</span><b id="delivery">0 мин</b></div>
+        <div class="row"><span><b>Общее время</b></span><b id="totalTime" class="total">0 мин</b></div>
+
+        <div class="hr"></div>
+
+        <h3 style="margin-top:0;">Данные для доставки</h3>
+        <div style="display:grid; gap:10px;">
+          <input class="input" id="name" placeholder="Имя" />
+          <input class="input" id="phone" placeholder="Телефон" />
+          <input class="input" id="addr" placeholder="Адрес доставки" />
+        </div>
+
+        <div style="display:flex; gap:10px; margin-top:12px; flex-wrap:wrap;">
+          <button class="btn" id="checkoutBtn" type="button">Оформить (демо)</button>
+          <button class="btn secondary" id="clearCart" type="button">Очистить</button>
+        </div>
+
+        <p class="small-muted" style="margin-top:10px;">
+          Корзина хранится в браузере (localStorage). Это статический сайт — без сервера/оплаты.
+        </p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div style="display:flex; align-items:center; gap:10px; margin-bottom:8px;">
+          <div class="brand-mark" style="width:34px;height:34px;border-radius:12px;">МП</div>
+          <div>
+            <b>Маленькая победа</b><br/>
+            <small>Онлайн‑заказ. Доставка: +1 минута за каждый км пути.</small>
+          </div>
+        </div>
+        
+      </div>
+      <div>
+        <div class="footer-nav">
+          <a href="menu.html">Меню</a>
+          <a href="cart.html">Корзина</a>
+          <a href="chefs.html">Повара</a>
+          <a href="reviews.html">Отзывы</a>
+          <a href="contacts.html">Контакты</a>
+        </div>
+        <div style="margin-top:10px;">
+          <small>© 2025 «Маленькая победа»</small>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/cart.js"></script>
+</body>
+</html>
